@@ -1,0 +1,4 @@
+[  425527ms] [ERROR] Failed to load resource: the server responded with a status of 404 (File not found) @ http://127.0.0.1:4173/images/projects/pharmabid.jpg:1
+[  425585ms] [ERROR] Failed to load resource: the server responded with a status of 404 (File not found) @ http://127.0.0.1:4173/images/projects/supplysense.jpg:1
+[  425588ms] [ERROR] Failed to load resource: the server responded with a status of 404 (File not found) @ http://127.0.0.1:4173/images/projects/resolveai.jpg:1
+[  425629ms] [ERROR] Failed to load resource: the server responded with a status of 404 (File not found) @ http://127.0.0.1:4173/images/projects/grounded-research-agent.jpg:1

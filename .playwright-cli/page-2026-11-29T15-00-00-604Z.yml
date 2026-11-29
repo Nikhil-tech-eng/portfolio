@@ -1,0 +1,23 @@
+- main [ref=f1e2]:
+  - generic [ref=f1e3]:
+    - button "Start over" [ref=f1e4]:
+      - generic [ref=f1e5]: NT
+      - generic [ref=f1e6]: Nikhil Teckchandani
+    - generic [ref=f1e7]:
+      - button "Switch to dark mode" [ref=f1e8]
+      - button "Contact" [ref=f1e12]
+  - generic [ref=f1e13]:
+    - generic [ref=f1e14]:
+      - paragraph [ref=f1e15]: Hey, I'm Nikhil Teckchandani 👋
+      - heading "Full Stack Developer" [level=1] [ref=f1e16]
+    - img "Nikhil Teckchandani" [ref=f1e19]
+  - generic [ref=f1e20]:
+    - generic [ref=f1e22]:
+      - textbox "Ask me anything…" [ref=f1e23]
+      - button "Send question" [disabled] [ref=f1e24]
+    - generic [ref=f1e27]:
+      - button "Me" [ref=f1e28]
+      - button "Projects" [ref=f1e33]
+      - button "Skills" [ref=f1e39]
+      - button "Fun" [ref=f1e45]
+      - button "Contact" [ref=f1e49]

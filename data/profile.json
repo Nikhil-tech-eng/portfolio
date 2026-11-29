@@ -1,0 +1,366 @@
+{
+  "_readme": {
+    "purpose": "Replace the placeholder values in this file with your own portfolio information. Keep the existing field names so the future chat interface can read the data consistently.",
+    "fields": {
+      "name": "Your full name or the professional name you want displayed.",
+      "role": "Your current role or professional headline.",
+      "shortBio": "A brief introduction suitable for an About response.",
+      "location": "Your city, region, country, or a remote-work label.",
+      "avatar": "A path or URL to your profile image.",
+      "resume": "A path or URL to your downloadable resume.",
+      "skills": "Skills grouped into languages, frameworks, and tools. Add or remove string values as needed.",
+      "projects": "A list of portfolio projects. Each project includes a title, description, techStack array, image path, GitHub URL, and live demo URL. Use an empty string when a link is unavailable.",
+      "experience": "A list of roles. Include company, role, location, startDate, endDate, and a highlights array. Use Present as endDate for a current role.",
+      "education": "A list of qualifications. Include institution, degree, field, location, startDate, endDate, and optional highlights.",
+      "contact": "Public contact details and profile links. Add more entries to otherSocials when needed.",
+      "funFacts": "Short personal facts that the chat can use in informal replies.",
+      "hobbies": "Activities and interests outside work.",
+      "faq": "Keyword-matched chat replies. keywords contains lowercase terms or phrases that may appear in a visitor question; answer is the hardcoded reply returned when a match is found. Put more specific entries before broad ones if the future matcher uses first-match behavior."
+    }
+  },
+  "name": "Nikhil Teckchandani",
+  "role": "Full Stack Developer",
+  "siteUrl": "https://nikhil-tech-eng.github.io/Portfolio/",
+  "shortBio": "I'm Nikhil Teckchandani, a full-stack developer working across data and AI, based in Mumbai. I'm a Computer Engineering student graduating in 2027 and a former Java Web Developer Intern. I build products end to end, from React and Next.js frontends to Spring Boot and FastAPI backends.",
+  "location": "Mumbai",
+  "avatar": "/images/avatar.png",
+  "resume": "/documents/resume.pdf",
+  "ui": {
+    "greeting": "Hey, I'm",
+    "wave": "👋",
+    "contactButton": "Contact",
+    "askPlaceholder": "Ask me anything…",
+    "sendQuestion": "Send question",
+    "lightTheme": "Switch to light mode",
+    "darkTheme": "Switch to dark mode",
+    "startOver": "Start over",
+    "typing": "Nikhil is typing",
+    "assistantLabel": "Nikhil",
+    "downloadResume": "Download Resume",
+    "viewDetails": "View details",
+    "closeDetails": "Close project details",
+    "github": "GitHub",
+    "linkedin": "LinkedIn",
+    "liveDemo": "Live demo",
+    "copyEmail": "Copy email address",
+    "emailCopied": "Email copied to clipboard",
+    "fallback": "I couldn't find an exact answer to that yet. Try one of these topics and I'll point you in the right direction.",
+    "sectionHeadings": {
+      "me": "A little about me",
+      "projects": "Selected projects",
+      "skills": "Skills & tools",
+      "experience": "Experience",
+      "education": "Education",
+      "fun": "Beyond the code",
+      "contact": "Let's connect"
+    },
+    "skillGroups": {
+      "languages": "Languages",
+      "frameworks": "Frameworks",
+      "tools": "Tools"
+    },
+    "quickActions": [
+      {
+        "key": "me",
+        "label": "Me",
+        "question": "Who are you? I want to know more about you."
+      },
+      {
+        "key": "projects",
+        "label": "Projects",
+        "question": "What projects have you built?"
+      },
+      {
+        "key": "skills",
+        "label": "Skills",
+        "question": "What are your skills and tools?"
+      },
+      {
+        "key": "fun",
+        "label": "Fun",
+        "question": "What do you enjoy outside work?"
+      },
+      {
+        "key": "contact",
+        "label": "Contact",
+        "question": "How can I contact you?"
+      }
+    ]
+  },
+  "skills": {
+    "languages": [
+      "English",
+      "Marathi",
+      "Sindhi",
+      "Hindi"
+    ],
+    "frameworks": [
+      "Spring Boot",
+      "React",
+      "Firebase",
+      "Android SDK"
+    ],
+    "tools": [
+      "Git",
+      "GitHub",
+      "Docker",
+      "Kubernetes",
+      "Minikube",
+      "Postman",
+      "Android Studio",
+      "VS Code",
+      "Neo4j",
+      "MySQL",
+      "PostgreSQL"
+    ]
+  },
+  "projects": [
+    {
+      "title": "PharmaBid Hyperlocal Engine",
+      "description": "Hyperlocal pharmacy marketplace that tackles fragmented inventory visibility and pricing for prescription and OTC medicines, with a live auction system.",
+      "techStack": "Next.js 16, React 19, TypeScript, Tailwind CSS 4, Rust 2024, Axum, Tokio, SQLx, PostgreSQL/PostGIS, Supabase Auth, Redis, Qdrant, Tauri 2, Docker, Render, and GitHub Actions",
+      "image": "",
+      "github": "",
+      "live": "https://pharmabid-web.onrender.com/"
+    },
+    {
+      "title": "SupplySense AI",
+      "description": "AI-powered supply chain platform combining demand forecasting, inventory optimization, supplier management, procurement, logistics, risk analysis and real-time dashboards.",
+      "techStack": ["Python", "FastAPI", "Next.js", "PostgreSQL", "LSTM", "TFT"],
+      "image": "",
+      "github": "https://github.com/Nikhil-tech-eng/SupplySense-AI",
+      "live": ""
+    },
+    {
+      "title": "ResolveAI",
+      "description": "AI-powered e-commerce support platform. Specialized agents understand customer issues, retrieve policies, troubleshoot problems and escalate when needed.",
+      "techStack": ["Python", "AI Agents"],
+      "image": "",
+      "github": "https://github.com/Nikhil-tech-eng/ResolveAI",
+      "live": ""
+    },
+    {
+      "title": "Grounded Research Agent",
+      "description": "Production-oriented AI research agent that plans tasks, picks retrieval tools, ranks evidence and gives source-grounded answers with confidence and limitations.",
+      "techStack": ["Python", "AI Agents", "Retrieval"],
+      "image": "",
+      "github": "https://github.com/Nikhil-tech-eng/grounded-research-agent",
+      "live": ""
+    },
+    {
+      "title": "DriftSketch",
+      "description": "Drift-aware sketch-based cardinality estimation for heterogeneous edge streams.",
+      "techStack": ["Python"],
+      "image": "",
+      "github": "https://github.com/Nikhil-tech-eng/DriftSketch",
+      "live": ""
+    },
+    {
+      "title": "Library Management System",
+      "description": "Cloud-native library platform that replaces monolithic desktop software with a containerized microservices architecture.",
+      "techStack": ["Python", "Docker", "Kubernetes", "Microservices"],
+      "image": "",
+      "github": "https://github.com/Nikhil-tech-eng/LibraryManagementSystem",
+      "live": ""
+    },
+    {
+      "title": "KarvIt",
+      "description": "Digital forensics tool for disk imaging and file carving. It creates disk images from removable drives and recovers PNG, JPEG, PDF and EVTX files.",
+      "techStack": ["Python", "Digital Forensics"],
+      "image": "",
+      "github": "https://github.com/Nikhil-tech-eng/Karv_it",
+      "live": ""
+    },
+    {
+      "title": "AI Expense Tracker",
+      "description": "Android app for managing personal expenses, with AI category suggestions, receipt scanning and transaction management.",
+      "techStack": ["Kotlin", "Android"],
+      "image": "",
+      "github": "https://github.com/Nikhil-tech-eng/AI_Expense_Tracker",
+      "live": ""
+    },
+    {
+      "title": "Distributed Tic-Tac-Toe",
+      "description": "Multiplayer tic-tac-toe with a client-server design, server-side game state, multiple rooms and a browser-based UI.",
+      "techStack": ["Java", "Java RMI"],
+      "image": "",
+      "github": "https://github.com/Nikhil-tech-eng/distributed-tic-tac-toe-java-rmi",
+      "live": ""
+    },
+    {
+      "title": "Upskill Resume",
+      "description": "AI-powered recruitment and resume analysis platform with a Spring Boot backend and a React frontend.",
+      "techStack": ["Java", "Spring Boot", "React", "PostgreSQL", "Gemini AI"],
+      "image": "",
+      "github": "https://github.com/Nikhil-tech-eng/Upskill_Resume",
+      "live": ""
+    },
+    {
+      "title": "VIP Pass Scanner",
+      "description": "Android app for secure event entry. It scans QR/barcodes, verifies passes in Firestore and keeps a scan history for staff.",
+      "techStack": ["Java", "Android", "Firebase Authentication", "Firestore"],
+      "image": "",
+      "github": "https://github.com/Nikhil-tech-eng/VIPPassScanner",
+      "live": ""
+    },
+    {
+      "title": "Entry Guard QR Generator",
+      "description": "Java tool that creates unique QR codes for event passes, which the scanner app can verify.",
+      "techStack": ["Java", "QR Code"],
+      "image": "",
+      "github": "https://github.com/Nikhil-tech-eng/Entry_Guard_QR_Generator",
+      "live": ""
+    },
+    {
+      "title": "Firebase Pass Importer",
+      "description": "Java utility that bulk-imports event and VIP pass records into Firestore and automates pass creation for large datasets.",
+      "techStack": ["Java", "Firebase", "Firestore"],
+      "image": "",
+      "github": "https://github.com/Nikhil-tech-eng/Firebase_Pass_Importer",
+      "live": ""
+    },
+    {
+      "title": "Voiz Pacer",
+      "description": "Python project.",
+      "techStack": ["Python"],
+      "image": "",
+      "github": "https://github.com/Nikhil-tech-eng/voiz-pacer",
+      "live": ""
+    }
+  ],
+  "experience": [
+    {
+      "company": "BIT CODE LABS PVT. LTD.",
+      "role": "Java Web Developer Intern",
+      "location": "Ulhasnagar",
+      "startDate": "Oct 2025",
+      "endDate": "Jul 2026",
+      "highlights": [
+        "Developed and maintained Java-based web applications according to business requirements.",
+        "Built and enhanced backend functionality in Java, collaborating with the development team.",
+        "Implemented and integrated RESTful APIs to support web application features.",
+        "Debugged, tested and resolved application issues to improve system stability.",
+        "Worked with React.js, Spring Boot and SQL across full web application development.",
+        "Assisted in deployment, maintenance and enhancement of existing web applications."
+      ]
+    },
+    {
+      "company": "Sound of Music (Freelance)",
+      "role": "IT Support & Systems",
+      "location": "Ulhasnagar",
+      "startDate": "Aug 2024",
+      "endDate": "Sep 2025",
+      "highlights": [
+        "Designed and set up a building-wide wired and WiFi network across three floors, resolving IP conflicts and configuring access points for stable connectivity.",
+        "Installed and troubleshot PCs and network hardware, and supported an SQL-based billing and accounts system used across departments."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Vivekanand Education Society's Institute of Technology (VESIT), Mumbai University",
+      "degree": "Bachelor of Engineering",
+      "field": "Computer Engineering",
+      "location": "Chembur, Mumbai",
+      "startDate": "",
+      "endDate": "2027",
+      "highlights": []
+    },
+    {
+      "institution": "Ramsheth Thakur College of Commerce & Science",
+      "degree": "Higher Secondary Certificate (HSC)",
+      "field": "Science",
+      "location": "Kharghar",
+      "startDate": "",
+      "endDate": "2020",
+      "highlights": []
+    },
+    {
+      "institution": "Jhulelal Trust School",
+      "degree": "Secondary School Certificate (SSC)",
+      "field": "",
+      "location": "Ulhasnagar",
+      "startDate": "",
+      "endDate": "2018",
+      "highlights": []
+    }
+  ],
+  "contact": {
+    "email": "teckchandaninikhil@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/nikhil-teckchandani-aa8b0b368/",
+    "github": "https://github.com/Nikhil-tech-eng",
+    "otherSocials": [
+      {
+        "platform": "Snapchat",
+        "url": "https://www.snapchat.com/add/codingwithn?share_id=onQwmZ0Ho1Q&locale=en-IN"
+      },
+      {
+        "platform": "WhatsApp",
+        "url": "https://wa.me/919766935022"
+      },
+      {
+        "platform": "Instagram",
+        "url": "https://www.instagram.com/official_nikhill"
+      }
+    ]
+  },
+  "funFacts": [
+    "At BIT CODE LABS, I worked across the full stack with Java, Spring Boot, React and SQL.",
+    "As an intern, I built and integrated RESTful APIs that powered real web application features.",
+    "I spent my internship debugging and testing live applications to make them more stable.",
+    "My internship ran from October 2025 to July 2026, and I also helped with deployment and maintenance.",
+    "One of my apps was used live at Ganpati Festival 2026 to verify event attendees.",
+    "My event app blocks duplicate entries by checking passes against Firebase in real time.",
+    "I built a QR pass generator and a bulk importer so large events can be onboarded quickly.",
+    "SupplySense has 19+ API modules, with JWT login and role-based access control.",
+    "SupplySense picks the best forecasting model (LSTM or TFT) automatically, based on live accuracy.",
+    "Upskill Resume scores resumes for ATS, finds skill gaps, and generates interview questions with Gemini AI.",
+    "My AI Expense Tracker scans receipts with ML Kit OCR and suggests categories using Gemini.",
+    "I built a multiplayer tic-tac-toe game with Java RMI, with a web bridge so browsers can play it."
+  ],
+  "hobbies": [
+    "Java Programming",
+    "Open-Source Projects",
+    "Problem Solving",
+    "Data Analysis",
+    "Learning New Technologies",
+    "Building Data-Driven Products"
+  ],
+  "faq": [
+    {
+      "section": "me",
+      "keywords": ["about", "who are you", "introduce yourself", "bio"],
+      "answer": "Hi! I'm Nikhil Teckchandani, a full-stack developer working across data and AI, based in Dombivli, India. I'm a Computer Engineering student (2027) and a former Java Web Developer Intern, and I build products end to end, from React/Next.js frontends to Spring Boot and FastAPI backends."
+    },
+    {
+      "section": "skills",
+      "keywords": ["skills", "technologies", "tech stack", "what do you know"],
+      "answer": "I work with Java and Python, frameworks like Spring Boot, FastAPI, React and Next.js, and databases like PostgreSQL and MySQL. I also use Firebase, Docker, Git, PyTorch and the Gemini API."
+    },
+    {
+      "section": "projects",
+      "keywords": ["projects", "portfolio", "work", "what have you built"],
+      "answer": "I've built SupplySense (AI supply chain forecasting), Upskill Resume (AI recruitment platform), an Event Access Management System used live at Ganpati Festival 2026, and an AI Expense Tracker. Ask me about any of them for more details."
+    },
+    {
+      "section": "experience",
+      "keywords": ["experience", "employment", "career", "job history"],
+      "answer": "I worked as a Java Web Developer Intern at BIT CODE LABS PVT. LTD. (Oct 2025 – Jul 2026), building web apps and REST APIs with Java, Spring Boot, React and SQL. Before that I did freelance IT support and systems work for Sound of Music (Aug 2024 – Sep 2025)."
+    },
+    {
+      "section": "education",
+      "keywords": ["education", "degree", "college", "university"],
+      "answer": "I'm pursuing a Bachelor of Engineering in Computer Engineering at VESIT, Mumbai University, expected in 2027."
+    },
+    {
+      "section": "contact",
+      "keywords": ["contact", "email", "hire", "get in touch"],
+      "answer": "You can reach me at teckchandaninikhil@gmail.com or connect with me on GitHub (Nikhil-tech-eng) and LinkedIn."
+    },
+    {
+      "section": "fun",
+      "keywords": ["hobbies", "interests", "fun facts", "outside work"],
+      "answer": "Outside work, I enjoy Java programming, open-source projects, problem solving and data analysis. I also like trying out new technologies."
+    }
+  ]
+}
