@@ -5,13 +5,15 @@ import { AnimatePresence, motion } from "framer-motion";
 import {
   ArrowRight,
   BriefcaseBusiness,
+  ChevronRight,
+  Github,
   Layers3,
   Laugh,
   Moon,
+  PartyPopper,
   RotateCcw,
-  Sparkles,
   Sun,
-  UserRoundSearch,
+  UserRoundPen,
 } from "lucide-react";
 import { FormEvent, useEffect, useMemo, useRef, useState } from "react";
 import { AnswerCard } from "@/components/AnswerCards";
@@ -27,11 +29,11 @@ type Turn = {
 };
 
 const actionStyles: Record<SectionKey, { color: string; icon: typeof Laugh }> = {
-  me: { color: "#329696", icon: Laugh },
-  projects: { color: "#3e9858", icon: BriefcaseBusiness },
-  skills: { color: "#856ed9", icon: Layers3 },
-  fun: { color: "#b95f9d", icon: Sparkles },
-  contact: { color: "#c19433", icon: UserRoundSearch },
+  me: { color: "#149c91", icon: Laugh },
+  projects: { color: "#2aaa5c", icon: BriefcaseBusiness },
+  skills: { color: "#805adf", icon: Layers3 },
+  fun: { color: "#d94faf", icon: PartyPopper },
+  contact: { color: "#dc8c20", icon: UserRoundPen },
   experience: { color: "#4177d9", icon: BriefcaseBusiness },
   education: { color: "#856ed9", icon: Layers3 },
 };
@@ -61,7 +63,7 @@ function ThemeButton({ dark, profile, onToggle }: { dark: boolean; profile: Prof
       type="button"
       onClick={onToggle}
       aria-label={dark ? profile.ui.lightTheme : profile.ui.darkTheme}
-      className="glass-panel grid h-10 w-10 place-items-center rounded-full text-neutral-700 transition hover:-translate-y-0.5 hover:scale-105 dark:text-neutral-200"
+      className="glass-panel grid h-8 w-8 place-items-center rounded-full text-neutral-600 transition hover:-translate-y-0.5 hover:scale-105 dark:text-neutral-200"
     >
       <AnimatePresence mode="wait" initial={false}>
         <motion.span
@@ -71,7 +73,7 @@ function ThemeButton({ dark, profile, onToggle }: { dark: boolean; profile: Prof
           exit={{ opacity: 0, rotate: 30, scale: 0.7 }}
           transition={{ duration: 0.18 }}
         >
-          {dark ? <Sun size={16} /> : <Moon size={16} />}
+          {dark ? <Sun size={14} /> : <Moon size={14} />}
         </motion.span>
       </AnimatePresence>
     </button>
@@ -91,7 +93,7 @@ function QuickActions({
 }) {
   return (
     <div
-      className={`custom-scrollbar flex w-full gap-2.5 overflow-x-auto px-1 pb-1 sm:justify-center ${compact ? "max-w-2xl" : "max-w-2xl sm:grid sm:grid-cols-5 sm:gap-3"}`}
+      className={`custom-scrollbar flex w-full gap-3 overflow-x-auto px-1 pb-1 sm:justify-center ${compact ? "max-w-2xl" : "max-w-[814px] sm:grid sm:grid-cols-5 sm:gap-4"}`}
     >
       {profile.ui.quickActions.map((action) => {
         const config = actionStyles[action.key];
@@ -102,16 +104,16 @@ function QuickActions({
             type="button"
             disabled={disabled}
             onClick={() => onSelect(action.question, action.key)}
-            whileHover={{ y: -3, scale: 1.025 }}
-            whileTap={{ scale: 0.96 }}
-            className={`glass-panel group shrink-0 rounded-2xl text-neutral-700 transition disabled:cursor-not-allowed disabled:opacity-55 dark:text-neutral-200 ${
+            whileHover={{ y: -3, scale: 1.03 }}
+            whileTap={{ scale: 0.98 }}
+            className={`quick-action group shrink-0 rounded-2xl text-neutral-700 disabled:cursor-not-allowed disabled:opacity-55 dark:text-neutral-100 ${
               compact
-                ? "flex h-11 items-center gap-2 px-3.5"
-                : "flex h-12 min-w-24 items-center justify-center gap-2 px-4 sm:aspect-square sm:h-auto sm:min-w-0 sm:flex-col sm:gap-1 sm:px-2"
+                ? "flex h-12 items-center gap-2.5 px-4"
+                : "flex h-[88px] min-w-[112px] flex-col items-center justify-center gap-2 px-4 sm:h-[95px] sm:min-w-0"
             }`}
           >
-            <Icon size={compact ? 16 : 20} strokeWidth={2.2} style={{ color: config.color }} />
-            <span className="text-xs font-semibold">{action.label}</span>
+            <Icon size={compact ? 17 : 22} strokeWidth={2} style={{ color: config.color }} />
+            <span className={compact ? "text-xs font-semibold" : "text-sm font-medium"}>{action.label}</span>
           </motion.button>
         );
       })}
@@ -133,8 +135,8 @@ function Composer({
   onSubmit: (event: FormEvent<HTMLFormElement>) => void;
 }) {
   return (
-    <form onSubmit={onSubmit} className="w-full max-w-xl">
-      <div className="glass-panel glass-strong flex min-h-14 items-center rounded-full p-1.5 pl-5 transition focus-within:border-blue-400/55 focus-within:shadow-[0_18px_70px_rgba(25,112,230,0.13)]">
+    <form onSubmit={onSubmit} className="w-full max-w-[640px]">
+      <div className="composer-glass flex h-14 items-center rounded-full p-1.5 pl-5 sm:pl-6">
         <input
           value={value}
           onChange={(event) => onChange(event.target.value)}
@@ -142,13 +144,13 @@ function Composer({
           autoComplete="off"
           placeholder={profile.ui.askPlaceholder}
           aria-label={profile.ui.askPlaceholder}
-          className="min-w-0 flex-1 bg-transparent pr-3 text-sm text-neutral-800 outline-none placeholder:text-neutral-500 disabled:opacity-60 dark:text-neutral-100 dark:placeholder:text-neutral-500"
+          className="relative z-10 min-w-0 flex-1 bg-transparent pr-3 text-base text-neutral-800 outline-none placeholder:text-[#9ca3af] disabled:opacity-60 dark:text-neutral-100 dark:placeholder:text-neutral-400"
         />
         <button
           type="submit"
           disabled={disabled || !value.trim()}
           aria-label={profile.ui.sendQuestion}
-          className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-[#0879eb] text-white shadow-[0_6px_18px_rgba(8,121,235,0.25)] transition hover:scale-105 hover:bg-[#006bd7] disabled:cursor-not-allowed disabled:opacity-45 disabled:hover:scale-100"
+          className="relative z-10 grid h-10 w-10 shrink-0 place-items-center rounded-full bg-[#3b82f6] text-white shadow-[0_5px_14px_rgba(37,99,235,0.24)] transition duration-200 hover:scale-105 hover:bg-[#2f73df] disabled:cursor-not-allowed disabled:bg-[#75a9ef] disabled:hover:scale-100"
         >
           <ArrowRight size={19} />
         </button>
@@ -191,8 +193,7 @@ export function ChatPortfolio({ profile }: { profile: Profile }) {
 
   useEffect(() => {
     const saved = window.localStorage.getItem("portfolio-theme");
-    const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
-    const nextDark = saved ? saved === "dark" : prefersDark;
+    const nextDark = saved === "dark";
     const frame = window.requestAnimationFrame(() => {
       setDark(nextDark);
       document.documentElement.classList.toggle("dark", nextDark);
@@ -254,23 +255,29 @@ export function ChatPortfolio({ profile }: { profile: Profile }) {
   };
 
   return (
-    <main className="relative z-10 min-h-[100svh] overflow-x-hidden">
+    <main className="relative min-h-[100svh] overflow-x-hidden">
       <Background />
 
-      <header className="fixed inset-x-0 top-0 z-50 flex items-center justify-between px-4 py-4 sm:px-7 sm:py-5">
-        <button type="button" onClick={reset} className="group flex items-center gap-2.5" aria-label={profile.ui.startOver}>
-          <span className="glass-panel grid h-9 w-9 place-items-center rounded-xl text-[11px] font-black tracking-[-0.04em] transition group-hover:-translate-y-0.5">{initials}</span>
-          <span className="hidden text-sm font-semibold tracking-[-0.025em] sm:block">{profile.name}</span>
-        </button>
+      <header className="fixed inset-x-0 top-0 z-50 flex items-center justify-between px-3 py-3 sm:px-6 sm:py-5">
+        <a
+          href="https://github.com/nikhil-tech-eng"
+          target="_blank"
+          rel="noreferrer"
+          className="github-pill flex h-9 items-center gap-2 rounded-full px-3 text-[11px] font-medium text-neutral-700 transition hover:-translate-y-0.5 hover:bg-white sm:h-11 sm:gap-2.5 sm:px-4 sm:text-sm"
+        >
+          <Github size={15} strokeWidth={2.1} />
+          <span>View my GitHub</span>
+          <ChevronRight size={14} strokeWidth={2} />
+        </a>
         <div className="flex items-center gap-2">
           {isChat ? (
             <button
               type="button"
               onClick={reset}
               aria-label={profile.ui.startOver}
-              className="glass-panel grid h-10 w-10 place-items-center rounded-full text-neutral-700 transition hover:-translate-y-0.5 dark:text-neutral-200"
+              className="glass-panel grid h-8 w-8 place-items-center rounded-full text-neutral-600 transition hover:-translate-y-0.5 dark:text-neutral-200"
             >
-              <RotateCcw size={15} />
+              <RotateCcw size={13} />
             </button>
           ) : null}
           <ThemeButton dark={dark} profile={profile} onToggle={toggleTheme} />
@@ -278,7 +285,7 @@ export function ChatPortfolio({ profile }: { profile: Profile }) {
             type="button"
             onClick={handleContact}
             disabled={typing}
-            className="glass-panel rounded-full px-4 py-2.5 text-xs font-semibold text-neutral-700 transition hover:-translate-y-0.5 hover:scale-[1.02] disabled:opacity-50 dark:text-neutral-200"
+            className="glass-panel h-8 rounded-full px-3 text-[11px] font-medium text-neutral-600 transition hover:-translate-y-0.5 hover:scale-[1.02] disabled:opacity-50 dark:text-neutral-200"
           >
             {profile.ui.contactButton}
           </button>
@@ -289,39 +296,60 @@ export function ChatPortfolio({ profile }: { profile: Profile }) {
         {!isChat ? (
           <motion.section
             key="landing"
-            className="relative z-10 flex min-h-[100svh] flex-col items-center justify-center px-4 pb-52 pt-24 text-center sm:pb-64"
-            initial={{ opacity: 0 }}
+            className="relative z-10 h-[100svh] overflow-hidden px-3 text-center sm:px-5"
+            initial={false}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0, y: -30 }}
             transition={{ duration: 0.35 }}
           >
+            <div
+              aria-hidden="true"
+              className="pointer-events-none absolute bottom-0 left-1/2 z-0 -translate-x-1/2 translate-y-[68%] select-none whitespace-nowrap text-[17vw] font-black leading-[0.8] tracking-[-0.04em] text-black/[0.035] dark:text-white/[0.04]"
+            >
+              NIKHIL
+            </div>
+
             <motion.div
-              initial={{ opacity: 0, y: -36 }}
+              className="relative z-10 mx-auto flex h-[100svh] min-h-[700px] w-full max-w-[850px] flex-col items-center pt-[clamp(6.5rem,16.5vh,11.25rem)]"
+              initial={false}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.72, ease: [0.22, 1, 0.36, 1] }}
             >
-              <p className="text-base font-semibold tracking-[-0.025em] text-neutral-700 dark:text-neutral-300 sm:text-xl">
+              <button
+                type="button"
+                onClick={reset}
+                aria-label={profile.ui.startOver}
+                className="logo-tile mb-3 grid h-11 w-11 place-items-center rounded-xl bg-white text-[13px] font-black tracking-[-0.04em] text-neutral-950 shadow-[0_10px_28px_rgba(30,35,50,0.10),0_2px_6px_rgba(30,35,50,0.07)] transition duration-200 hover:-translate-y-1 dark:bg-white dark:text-neutral-950"
+              >
+                {initials}
+              </button>
+              <p className="text-[clamp(1.22rem,1.5vw,1.75rem)] font-medium leading-tight tracking-[-0.025em] text-neutral-800 dark:text-neutral-200">
                 {profile.ui.greeting} {profile.name} <span aria-hidden="true">{profile.ui.wave}</span>
               </p>
-              <h1 className="mt-1 text-[clamp(3.15rem,9vw,7.7rem)] font-black leading-[0.88] tracking-[-0.075em] text-neutral-950 dark:text-white">
+              <h1 className="mt-2 whitespace-nowrap text-[clamp(2.35rem,5.5vw,5.5rem)] font-black leading-[0.92] tracking-[-0.055em] text-neutral-950 dark:text-white">
                 {profile.role}
               </h1>
+
+              <motion.div
+                layoutId="portfolio-avatar"
+                className="relative z-10 mt-5 h-[200px] w-[200px] sm:h-[235px] sm:w-[235px]"
+                initial={false}
+                animate={{ opacity: 1, y: [0, -5, 0], scale: 1 }}
+                transition={{
+                  opacity: { duration: 0.65, delay: 0.12 },
+                  scale: { duration: 0.65, delay: 0.12 },
+                  y: { repeat: Infinity, duration: 5.2, ease: "easeInOut", delay: 0.3 },
+                }}
+              >
+                <Image src={profile.avatar} alt={profile.name} fill priority sizes="(max-width: 640px) 200px, 235px" className="object-contain" />
+              </motion.div>
+
+              <div className="mt-3 flex w-full flex-col items-center gap-3.5">
+                <Composer profile={profile} value={input} disabled={typing} onChange={setInput} onSubmit={handleSubmit} />
+                <QuickActions profile={profile} compact={false} disabled={typing} onSelect={ask} />
+              </div>
             </motion.div>
 
-            <motion.div
-              layoutId="portfolio-avatar"
-              className="relative z-10 mt-3 h-[30vh] min-h-52 max-h-80 w-[min(82vw,340px)]"
-              initial={{ opacity: 0, y: 40, scale: 0.93 }}
-              animate={{ opacity: 1, y: [0, -7, 0], scale: 1 }}
-              transition={{
-                opacity: { duration: 0.65, delay: 0.12 },
-                scale: { duration: 0.65, delay: 0.12 },
-                y: { repeat: Infinity, duration: 4.8, ease: "easeInOut", delay: 0.3 },
-              }}
-            >
-              <div className="absolute inset-x-[12%] bottom-[6%] h-[18%] rounded-full bg-black/12 blur-2xl dark:bg-black/45" />
-              <Image src={profile.avatar} alt={profile.name} fill priority sizes="(max-width: 640px) 82vw, 340px" className="object-contain drop-shadow-[0_22px_25px_rgba(15,20,35,0.16)]" />
-            </motion.div>
           </motion.section>
         ) : (
           <motion.section
@@ -384,25 +412,16 @@ export function ChatPortfolio({ profile }: { profile: Profile }) {
         )}
       </AnimatePresence>
 
-      <div className="pointer-events-none fixed inset-x-0 bottom-0 z-40 h-56 bg-gradient-to-t from-[rgba(var(--page-rgb),0.96)] via-[rgba(var(--page-rgb),0.75)] to-transparent sm:h-48" />
-      <motion.div
-        className={`fixed inset-x-0 bottom-0 z-50 mx-auto flex w-full flex-col items-center gap-3 px-3 pb-[max(1rem,env(safe-area-inset-bottom))] sm:px-5 ${isChat ? "max-w-3xl" : "max-w-2xl"}`}
-        initial={{ opacity: 0, y: 70 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.7, delay: 0.16, ease: [0.22, 1, 0.36, 1] }}
-      >
-        {isChat ? (
-          <>
-            <QuickActions profile={profile} compact disabled={typing} onSelect={ask} />
-            <Composer profile={profile} value={input} disabled={typing} onChange={setInput} onSubmit={handleSubmit} />
-          </>
-        ) : (
-          <>
-            <Composer profile={profile} value={input} disabled={typing} onChange={setInput} onSubmit={handleSubmit} />
-            <QuickActions profile={profile} compact={false} disabled={typing} onSelect={ask} />
-          </>
-        )}
-      </motion.div>
+      {isChat ? (
+        <motion.div
+          className="fixed inset-x-0 bottom-0 z-50 mx-auto flex w-full max-w-3xl flex-col items-center gap-3 px-3 pb-[max(1rem,env(safe-area-inset-bottom))] sm:px-5"
+          initial={false}
+          animate={{ opacity: 1, y: 0 }}
+        >
+          <QuickActions profile={profile} compact disabled={typing} onSelect={ask} />
+          <Composer profile={profile} value={input} disabled={typing} onChange={setInput} onSubmit={handleSubmit} />
+        </motion.div>
+      ) : null}
     </main>
   );
 }

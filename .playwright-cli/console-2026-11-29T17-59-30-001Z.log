@@ -1,0 +1,17 @@
+[    4460ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[    5114ms] [LOG] [HMR] connected @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[    9241ms] [WARNING] The resource http://localhost:3002/images/avatar.png was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3002/:1
+[   88323ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[   88431ms] [LOG] [Fast Refresh] done in 214ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[   91573ms] [WARNING] The resource http://localhost:3002/images/avatar.png was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3002/:1
+[  140209ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[  140292ms] [LOG] [Fast Refresh] done in 188ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[  181163ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[  181435ms] [LOG] [Fast Refresh] done in 377ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[  184266ms] [WARNING] The resource http://localhost:3002/images/avatar.png was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3002/:1
+[  250058ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[  250203ms] [LOG] [Fast Refresh] done in 250ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[  253172ms] [WARNING] The resource http://localhost:3002/images/avatar.png was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3002/:1
+[  274869ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[  275293ms] [LOG] [Fast Refresh] done in 528ms @ http://localhost:3002/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[  277980ms] [WARNING] The resource http://localhost:3002/images/avatar.png was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3002/:1
