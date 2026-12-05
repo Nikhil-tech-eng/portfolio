@@ -116,14 +116,6 @@
   },
   "projects": [
     {
-      "title": "PharmaBid Hyperlocal Engine",
-      "description": "Hyperlocal pharmacy marketplace that tackles fragmented inventory visibility and pricing for prescription and OTC medicines, with a live auction system.",
-      "techStack": "Next.js 16, React 19, TypeScript, Tailwind CSS 4, Rust 2024, Axum, Tokio, SQLx, PostgreSQL/PostGIS, Supabase Auth, Redis, Qdrant, Tauri 2, Docker, Render, and GitHub Actions",
-      "image": "",
-      "github": "",
-      "live": "https://pharmabid-web.onrender.com/"
-    },
-    {
       "title": "SupplySense AI",
       "description": "AI-powered supply chain platform combining demand forecasting, inventory optimization, supplier management, procurement, logistics, risk analysis and real-time dashboards.",
       "techStack": ["Python", "FastAPI", "Next.js", "PostgreSQL", "LSTM", "TFT"],
